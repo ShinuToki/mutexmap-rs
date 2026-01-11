@@ -1,0 +1,1034 @@
+[
+  {
+    "timestamp": "2026-01-10T22:52:10.340600700Z",
+    "object_type": "Mutant",
+    "name": "RefreshRA_Mutex_Flag",
+    "path": "\\BaseNamedObjects\\RefreshRA_Mutex_Flag",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.341022400Z",
+    "object_type": "Mutant",
+    "name": "Instance3:  ESENT Performance Data Schema Version 295",
+    "path": "\\BaseNamedObjects\\Instance3:  ESENT Performance Data Schema Version 295",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.341444200Z",
+    "object_type": "Semaphore",
+    "name": "UsGthrCtrlFltPipeMssGthrPipe208RCM",
+    "path": "\\BaseNamedObjects\\UsGthrCtrlFltPipeMssGthrPipe208RCM",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.341802400Z",
+    "object_type": "Mutant",
+    "name": "C::Users:joanl:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!01a1b20",
+    "path": "\\BaseNamedObjects\\C::Users:joanl:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!01a1b20",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.342136500Z",
+    "object_type": "Semaphore",
+    "name": "MEMORYGuard_Reader",
+    "path": "\\BaseNamedObjects\\MEMORYGuard_Reader",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.342475700Z",
+    "object_type": "Mutant",
+    "name": "WmiApSrv",
+    "path": "\\BaseNamedObjects\\WmiApSrv",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.342814Z",
+    "object_type": "Mutant",
+    "name": "MSDTC_STATS_EVENT",
+    "path": "\\BaseNamedObjects\\MSDTC_STATS_EVENT",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.343140900Z",
+    "object_type": "Mutant",
+    "name": "C::Users:joanl:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!01310e8",
+    "path": "\\BaseNamedObjects\\C::Users:joanl:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!01310e8",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.343473Z",
+    "object_type": "Semaphore",
+    "name": "{52813408-3561-4705-820a-2b3b78be92ba}_nvtopps",
+    "path": "\\BaseNamedObjects\\{52813408-3561-4705-820a-2b3b78be92ba}_nvtopps",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.343799500Z",
+    "object_type": "Mutant",
+    "name": "Log.NVIDIA Overlay.exe.log{C40CFCD4-C757-4139-A4DA-7CB51A8DBF80}",
+    "path": "\\BaseNamedObjects\\Log.NVIDIA Overlay.exe.log{C40CFCD4-C757-4139-A4DA-7CB51A8DBF80}",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.344108600Z",
+    "object_type": "Mutant",
+    "name": "GridLicenseTrustedStoreMutex-EB81BFF2-0F19-400C-B520-4B5F3CC6DC73",
+    "path": "\\BaseNamedObjects\\GridLicenseTrustedStoreMutex-EB81BFF2-0F19-400C-B520-4B5F3CC6DC73",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.344417300Z",
+    "object_type": "Mutant",
+    "name": "NvXDSync-{3FE50880-8CA3-4FE1-A0B7-F11661CDD21E}-1",
+    "path": "\\BaseNamedObjects\\NvXDSync-{3FE50880-8CA3-4FE1-A0B7-F11661CDD21E}-1",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.344721900Z",
+    "object_type": "Mutant",
+    "name": "C::Users:joanl:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!rwWriterMutex",
+    "path": "\\BaseNamedObjects\\C::Users:joanl:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!rwWriterMutex",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.345025Z",
+    "object_type": "Mutant",
+    "name": "NvXDSync-{3FE50880-8CA3-4FE1-A0B7-F11661CDD21E}-2",
+    "path": "\\BaseNamedObjects\\NvXDSync-{3FE50880-8CA3-4FE1-A0B7-F11661CDD21E}-2",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.345333200Z",
+    "object_type": "Mutant",
+    "name": "RefreshRA_Mutex_Lib",
+    "path": "\\BaseNamedObjects\\RefreshRA_Mutex_Lib",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.345657Z",
+    "object_type": "Mutant",
+    "name": "NvXDSync-{3FE50880-8CA3-4FE1-A0B7-F11661CDD21E}-3",
+    "path": "\\BaseNamedObjects\\NvXDSync-{3FE50880-8CA3-4FE1-A0B7-F11661CDD21E}-3",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.345965200Z",
+    "object_type": "Mutant",
+    "name": "GamePlatformServices_Watchdog_Mutex",
+    "path": "\\BaseNamedObjects\\GamePlatformServices_Watchdog_Mutex",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.346261800Z",
+    "object_type": "Mutant",
+    "name": "NvXDSync-{3FE50880-8CA3-4FE1-A0B7-F11661CDD21E}-4",
+    "path": "\\BaseNamedObjects\\NvXDSync-{3FE50880-8CA3-4FE1-A0B7-F11661CDD21E}-4",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.346555500Z",
+    "object_type": "Mutant",
+    "name": "ClickToRun_ExecutionContext",
+    "path": "\\BaseNamedObjects\\ClickToRun_ExecutionContext",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.346851300Z",
+    "object_type": "Mutant",
+    "name": "NvXDSync-{3FE50880-8CA3-4FE1-A0B7-F11661CDD21E}-5",
+    "path": "\\BaseNamedObjects\\NvXDSync-{3FE50880-8CA3-4FE1-A0B7-F11661CDD21E}-5",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.347144400Z",
+    "object_type": "Mutant",
+    "name": "GridLicenseUtilMutex-D2FCF701-B1AC-4158-B070-B5944D631573",
+    "path": "\\BaseNamedObjects\\GridLicenseUtilMutex-D2FCF701-B1AC-4158-B070-B5944D631573",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.347439800Z",
+    "object_type": "Semaphore",
+    "name": "WmiAdapterInit",
+    "path": "\\BaseNamedObjects\\WmiAdapterInit",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.347749200Z",
+    "object_type": "Mutant",
+    "name": "Instance:  ESENT Performance Data Schema Version 295",
+    "path": "\\BaseNamedObjects\\Instance:  ESENT Performance Data Schema Version 295",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.348056200Z",
+    "object_type": "Mutant",
+    "name": "C::Users:joanl:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!ThumbnailCacheInit",
+    "path": "\\BaseNamedObjects\\C::Users:joanl:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!ThumbnailCacheInit",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.348355800Z",
+    "object_type": "Mutant",
+    "name": "SearchServiceMUT",
+    "path": "\\BaseNamedObjects\\SearchServiceMUT",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.348649500Z",
+    "object_type": "Mutant",
+    "name": "Log.nvcontainer.exe.log{C40CFCD4-C757-4139-A4DA-7CB51A8DBF80}",
+    "path": "\\BaseNamedObjects\\Log.nvcontainer.exe.log{C40CFCD4-C757-4139-A4DA-7CB51A8DBF80}",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.348944600Z",
+    "object_type": "Semaphore",
+    "name": "DaxUseSemaphore_Microsoft.GamingServices_33.108.12001.0_x64__8wekyb3d8bbwe",
+    "path": "\\BaseNamedObjects\\DaxUseSemaphore_Microsoft.GamingServices_33.108.12001.0_x64__8wekyb3d8bbwe",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.349235800Z",
+    "object_type": "Mutant",
+    "name": "ClickToRun_ResumeScenario",
+    "path": "\\BaseNamedObjects\\ClickToRun_ResumeScenario",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.349525700Z",
+    "object_type": "Semaphore",
+    "name": "MEMORYGuard_Writter",
+    "path": "\\BaseNamedObjects\\MEMORYGuard_Writter",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.349813500Z",
+    "object_type": "Mutant",
+    "name": "MSCTF.CtfWatchdogInstMutex5",
+    "path": "\\BaseNamedObjects\\MSCTF.CtfWatchdogInstMutex5",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.350103400Z",
+    "object_type": "Mutant",
+    "name": "C::Users:joanl:AppData:Local:Microsoft:Windows:Explorer:iconcache_idx.db!IconCacheInit",
+    "path": "\\BaseNamedObjects\\C::Users:joanl:AppData:Local:Microsoft:Windows:Explorer:iconcache_idx.db!IconCacheInit",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.350392400Z",
+    "object_type": "Mutant",
+    "name": "Scsi0:_RO",
+    "path": "\\BaseNamedObjects\\Scsi0:_RO",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.350681500Z",
+    "object_type": "Semaphore",
+    "name": "UsGthrFltPipeMssGthrPipe208_1TRM",
+    "path": "\\BaseNamedObjects\\UsGthrFltPipeMssGthrPipe208_1TRM",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.350972800Z",
+    "object_type": "Mutant",
+    "name": "RefreshRA_Mutex",
+    "path": "\\BaseNamedObjects\\RefreshRA_Mutex",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.351261500Z",
+    "object_type": "Mutant",
+    "name": "RasPbFile",
+    "path": "\\BaseNamedObjects\\RasPbFile",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.351547800Z",
+    "object_type": "Mutant",
+    "name": "Scsi1:_RO",
+    "path": "\\BaseNamedObjects\\Scsi1:_RO",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.351837Z",
+    "object_type": "Semaphore",
+    "name": "UsGthrFltPipeMssGthrPipe208_1RCM",
+    "path": "\\BaseNamedObjects\\UsGthrFltPipeMssGthrPipe208_1RCM",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.352127700Z",
+    "object_type": "Mutant",
+    "name": "C::Users:joanl:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!026e548",
+    "path": "\\BaseNamedObjects\\C::Users:joanl:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!026e548",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.352422300Z",
+    "object_type": "Mutant",
+    "name": "{52813408-3561-4705-820a-2b3b78be92ba}_0",
+    "path": "\\BaseNamedObjects\\{52813408-3561-4705-820a-2b3b78be92ba}_0",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.352710900Z",
+    "object_type": "Mutant",
+    "name": "C::Users:joanl:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!026cee8",
+    "path": "\\BaseNamedObjects\\C::Users:joanl:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!026cee8",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.353000900Z",
+    "object_type": "Mutant",
+    "name": "C::Users:joanl:AppData:Local:Microsoft:Windows:Explorer:iconcache_idx.db!rwWriterMutex",
+    "path": "\\BaseNamedObjects\\C::Users:joanl:AppData:Local:Microsoft:Windows:Explorer:iconcache_idx.db!rwWriterMutex",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.353287900Z",
+    "object_type": "Mutant",
+    "name": "C__Program Files (x86)_Citrix_Logs_UpdaterService.log_rolling",
+    "path": "\\BaseNamedObjects\\C__Program Files (x86)_Citrix_Logs_UpdaterService.log_rolling",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.353571400Z",
+    "object_type": "Mutant",
+    "name": "Scsi2:_RO",
+    "path": "\\BaseNamedObjects\\Scsi2:_RO",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.353853900Z",
+    "object_type": "Semaphore",
+    "name": "WmiAdapterUninit",
+    "path": "\\BaseNamedObjects\\WmiAdapterUninit",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.354138900Z",
+    "object_type": "Mutant",
+    "name": "AudioResourceAcquisitionMutex",
+    "path": "\\BaseNamedObjects\\AudioResourceAcquisitionMutex",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.354428700Z",
+    "object_type": "Mutant",
+    "name": "WindowsSearchService_EfsRegKeysMutex",
+    "path": "\\BaseNamedObjects\\WindowsSearchService_EfsRegKeysMutex",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.354715200Z",
+    "object_type": "Mutant",
+    "name": "Instance0:  ESENT Performance Data Schema Version 295",
+    "path": "\\BaseNamedObjects\\Instance0:  ESENT Performance Data Schema Version 295",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.355002200Z",
+    "object_type": "Mutant",
+    "name": "GameWnf_Mutex",
+    "path": "\\BaseNamedObjects\\GameWnf_Mutex",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.355287300Z",
+    "object_type": "Mutant",
+    "name": "ClickToRun_System_SingleInstance_16",
+    "path": "\\BaseNamedObjects\\ClickToRun_System_SingleInstance_16",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.355574100Z",
+    "object_type": "Semaphore",
+    "name": "AmiUtcThrottlingSemaphore",
+    "path": "\\BaseNamedObjects\\AmiUtcThrottlingSemaphore",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.355860600Z",
+    "object_type": "Mutant",
+    "name": "MoUsoCoreworkerRunning",
+    "path": "\\BaseNamedObjects\\MoUsoCoreworkerRunning",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.356146500Z",
+    "object_type": "Mutant",
+    "name": "OOC State Mutex",
+    "path": "\\BaseNamedObjects\\OOC State Mutex",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.356431500Z",
+    "object_type": "Mutant",
+    "name": "Instance1:  ESENT Performance Data Schema Version 295",
+    "path": "\\BaseNamedObjects\\Instance1:  ESENT Performance Data Schema Version 295",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.356715700Z",
+    "object_type": "Mutant",
+    "name": "ZonesCacheCounterMutex",
+    "path": "\\BaseNamedObjects\\ZonesCacheCounterMutex",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.357002500Z",
+    "object_type": "Mutant",
+    "name": "{A3BD3259-3E4F-428a-84C8-F0463A9D3EB5}",
+    "path": "\\BaseNamedObjects\\{A3BD3259-3E4F-428a-84C8-F0463A9D3EB5}",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.357288400Z",
+    "object_type": "Semaphore",
+    "name": "UsGthrCtrlFltPipeMssGthrPipe208TRM",
+    "path": "\\BaseNamedObjects\\UsGthrCtrlFltPipeMssGthrPipe208TRM",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.357620400Z",
+    "object_type": "Mutant",
+    "name": "CDPUserSvc_Ready_db7a3b24-68b7-4c2e-8335-533dd99ee0f6_S-1-5-21-1679194224-4070765323-3949800032-1001",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\CDPUserSvc_Ready_db7a3b24-68b7-4c2e-8335-533dd99ee0f6_S-1-5-21-1679194224-4070765323-3949800032-1001",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.357943600Z",
+    "object_type": "Mutant",
+    "name": "App.a41919fab5e0a387_19024_Mutex",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\App.a41919fab5e0a387_19024_Mutex",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.358245800Z",
+    "object_type": "Mutant",
+    "name": "com.citrix.devicetrust.client.once",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\com.citrix.devicetrust.client.once",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.358538200Z",
+    "object_type": "Mutant",
+    "name": "{fbddceaa1c074eed842d248f816705a2}_0",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\{fbddceaa1c074eed842d248f816705a2}_0",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.358829600Z",
+    "object_type": "Mutant",
+    "name": "App.a41919fab5e0a387_61E9B470-92E6-482B-AFD8-38C1FB464FB5_Mutex",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\App.a41919fab5e0a387_61E9B470-92E6-482B-AFD8-38C1FB464FB5_Mutex",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.359118300Z",
+    "object_type": "Mutant",
+    "name": "SmartScreenRemoteDatacustomSettings1ba47828e0fa7c728a29ccc5f6844e7b",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\SmartScreenRemoteDatacustomSettings1ba47828e0fa7c728a29ccc5f6844e7b",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.359407300Z",
+    "object_type": "Semaphore",
+    "name": "CDP_CALLBACK_06682230-9C87-FD0C-D983-57B6D2D0B88C",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\CDP_CALLBACK_06682230-9C87-FD0C-D983-57B6D2D0B88C",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.359695100Z",
+    "object_type": "Mutant",
+    "name": "SmartScreenRemoteDatawarnStateCachefe567b9e76f40f2da56959724d5dc4c3",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\SmartScreenRemoteDatawarnStateCachefe567b9e76f40f2da56959724d5dc4c3",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.359982800Z",
+    "object_type": "Semaphore",
+    "name": "CDP_CALLBACK_2B09496A-1506-B4C8-6D83-FFC62BDC3B47",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\CDP_CALLBACK_2B09496A-1506-B4C8-6D83-FFC62BDC3B47",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.360275800Z",
+    "object_type": "Semaphore",
+    "name": "CDP_CALLBACK_02FCFD37-5A9B-1F98-13F0-F62F65859AEC",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\CDP_CALLBACK_02FCFD37-5A9B-1F98-13F0-F62F65859AEC",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.360567900Z",
+    "object_type": "Semaphore",
+    "name": "CDP_CALLBACK_63E0A949-2D18-11BD-E93E-121FE399C250",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\CDP_CALLBACK_63E0A949-2D18-11BD-E93E-121FE399C250",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.360858800Z",
+    "object_type": "Mutant",
+    "name": "_675531BB6E734D2F846AB8511A8963FD_C:_Users_joanl_AppData_Local_Microsoft_VSApplicationInsights_vstelAIF-312cbd79-9dbb-4c48-a7da-3cc2a931cb70",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\_675531BB6E734D2F846AB8511A8963FD_C:_Users_joanl_AppData_Local_Microsoft_VSApplicationInsights_vstelAIF-312cbd79-9dbb-4c48-a7da-3cc2a931cb70",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.361147200Z",
+    "object_type": "Mutant",
+    "name": "HKEY_LOCAL_MACHINE_SOFTWARE_Microsoft_Speech_OneCore_Voices_Tokens_MSTTS_V110_esES_LauraM_Mutex",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\HKEY_LOCAL_MACHINE_SOFTWARE_Microsoft_Speech_OneCore_Voices_Tokens_MSTTS_V110_esES_LauraM_Mutex",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.361436300Z",
+    "object_type": "Mutant",
+    "name": "FileZilla3DragDropExtMutex",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\FileZilla3DragDropExtMutex",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.361722Z",
+    "object_type": "Mutant",
+    "name": "MSCTF.CtfMonitorInstMutexDefault5",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\MSCTF.CtfMonitorInstMutexDefault5",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.362012800Z",
+    "object_type": "Mutant",
+    "name": "LockScreenDataLayerMutex",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\LockScreenDataLayerMutex",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.362302300Z",
+    "object_type": "Mutant",
+    "name": "MSCTF.Asm.MutexDefault5",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\MSCTF.Asm.MutexDefault5",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.362591100Z",
+    "object_type": "Semaphore",
+    "name": "CDP_CALLBACK_F3A0FAB1-9805-6974-7B76-D8C13D26D25C",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\CDP_CALLBACK_F3A0FAB1-9805-6974-7B76-D8C13D26D25C",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.362876100Z",
+    "object_type": "Mutant",
+    "name": "Jellyfin.Windows.Tray",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\Jellyfin.Windows.Tray",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.363167300Z",
+    "object_type": "Mutant",
+    "name": "MidiMapper_modLongMessage_RefCnt",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\MidiMapper_modLongMessage_RefCnt",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.363454600Z",
+    "object_type": "Mutant",
+    "name": "__DDrawCheckExclMode__",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\__DDrawCheckExclMode__",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.363736200Z",
+    "object_type": "Mutant",
+    "name": "antigravity",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\antigravity",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.364025600Z",
+    "object_type": "Mutant",
+    "name": "HKEY_LOCAL_MACHINE_SOFTWARE_Microsoft_Speech_Voices_Tokens_TTS_MS_ES-ES_HELENA_11.0_Mutex",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\HKEY_LOCAL_MACHINE_SOFTWARE_Microsoft_Speech_Voices_Tokens_TTS_MS_ES-ES_HELENA_11.0_Mutex",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.364309500Z",
+    "object_type": "Mutant",
+    "name": "nppInstance",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\nppInstance",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.364598100Z",
+    "object_type": "Mutant",
+    "name": "CicLoadWinStaWinSta0",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\CicLoadWinStaWinSta0",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.364881200Z",
+    "object_type": "Mutant",
+    "name": "C__Program Files_TeamViewer_TeamViewer.exe",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\C__Program Files_TeamViewer_TeamViewer.exe",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.365168200Z",
+    "object_type": "Mutant",
+    "name": "EVERYTHING_MUTEX",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\EVERYTHING_MUTEX",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.365456900Z",
+    "object_type": "Semaphore",
+    "name": "CDP_CALLBACK_ACE0C0E9-FC80-CFFD-DC52-23807A3B6C4B",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\CDP_CALLBACK_ACE0C0E9-FC80-CFFD-DC52-23807A3B6C4B",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.365741600Z",
+    "object_type": "Mutant",
+    "name": "SignalManager_RegistrationCacheMutex",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\SignalManager_RegistrationCacheMutex",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.366025700Z",
+    "object_type": "Mutant",
+    "name": "NVSVC64.DLL",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\NVSVC64.DLL",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.366317400Z",
+    "object_type": "Mutant",
+    "name": "HKEY_LOCAL_MACHINE_SOFTWARE_Microsoft_Speech_OneCore_Voices_Tokens_MSTTS_V110_esES_HelenaM_Mutex",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\HKEY_LOCAL_MACHINE_SOFTWARE_Microsoft_Speech_OneCore_Voices_Tokens_MSTTS_V110_esES_HelenaM_Mutex",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.366606500Z",
+    "object_type": "Mutant",
+    "name": "App.67ef8a744d93978a_randomKey_Mutex",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\App.67ef8a744d93978a_randomKey_Mutex",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.366895900Z",
+    "object_type": "Semaphore",
+    "name": "/olk_pim",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\/olk_pim",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.367184200Z",
+    "object_type": "Mutant",
+    "name": "SmartScreenRemoteDatacustomSynchronousLookupUris1ba47828e0fa7c728a29ccc5f6844e7b",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\SmartScreenRemoteDatacustomSynchronousLookupUris1ba47828e0fa7c728a29ccc5f6844e7b",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.367470Z",
+    "object_type": "Mutant",
+    "name": "{E31B8134-4C7B-4E71-A461-B9A22A6A27CF}_0",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\{E31B8134-4C7B-4E71-A461-B9A22A6A27CF}_0",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.367761300Z",
+    "object_type": "Mutant",
+    "name": "InputServiceHostMutex",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\InputServiceHostMutex",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.368050300Z",
+    "object_type": "Mutant",
+    "name": "SteamWebHelper_GPUProcPIDStream_mutex-IPCWrapper",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\SteamWebHelper_GPUProcPIDStream_mutex-IPCWrapper",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.368345800Z",
+    "object_type": "Semaphore",
+    "name": "STEAM_DIPC_CONSUME",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\STEAM_DIPC_CONSUME",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.368629300Z",
+    "object_type": "Mutant",
+    "name": "AMResourceMutex3",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\AMResourceMutex3",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.368918100Z",
+    "object_type": "Mutant",
+    "name": "Ditto Is Now Running",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\Ditto Is Now Running",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.369211300Z",
+    "object_type": "Mutant",
+    "name": "CDdf212806D6EmB31yE0c",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\CDdf212806D6EmB31yE0c",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.369500800Z",
+    "object_type": "Mutant",
+    "name": "VCTIP_14.43.34808.0_MUTEX",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\VCTIP_14.43.34808.0_MUTEX",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.369790800Z",
+    "object_type": "Mutant",
+    "name": "AppRRunning",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\AppRRunning",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.370085700Z",
+    "object_type": "Mutant",
+    "name": "SessionImmersiveColorMutex",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\SessionImmersiveColorMutex",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.370378100Z",
+    "object_type": "Semaphore",
+    "name": "CDP_CALLBACK_78C1179E-65CA-B492-8E17-45A6AD44F756",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\CDP_CALLBACK_78C1179E-65CA-B492-8E17-45A6AD44F756",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.370669Z",
+    "object_type": "Mutant",
+    "name": "HKEY_LOCAL_MACHINE_SOFTWARE_Microsoft_Speech_OneCore_Voices_Tokens_MSTTS_V110_esES_PabloM_Mutex",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\HKEY_LOCAL_MACHINE_SOFTWARE_Microsoft_Speech_OneCore_Voices_Tokens_MSTTS_V110_esES_PabloM_Mutex",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.370954800Z",
+    "object_type": "Semaphore",
+    "name": "CDP_CALLBACK_A155CD1D-C762-0D9B-559C-4DE9D0691DCE",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\CDP_CALLBACK_A155CD1D-C762-0D9B-559C-4DE9D0691DCE",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.371242100Z",
+    "object_type": "Mutant",
+    "name": "DDrawDriverObjectListMutex",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\DDrawDriverObjectListMutex",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.371528500Z",
+    "object_type": "Semaphore",
+    "name": "SREAM_DIPC_PRODUCE",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\SREAM_DIPC_PRODUCE",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.371812Z",
+    "object_type": "Mutant",
+    "name": "_!SHMSFTHISTORY!_",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\_!SHMSFTHISTORY!_",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.372097700Z",
+    "object_type": "Semaphore",
+    "name": "microsoft.windows.immersivecontrolpanel_QS_00003d98",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\microsoft.windows.immersivecontrolpanel_QS_00003d98",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.372381800Z",
+    "object_type": "Mutant",
+    "name": "PSReadLineHistoryFile_351006149",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\PSReadLineHistoryFile_351006149",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.372780Z",
+    "object_type": "Mutant",
+    "name": "SmartScreenRemoteDatatopTraffic1ba47828e0fa7c728a29ccc5f6844e7b",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\SmartScreenRemoteDatatopTraffic1ba47828e0fa7c728a29ccc5f6844e7b",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.373140900Z",
+    "object_type": "Mutant",
+    "name": "{1ABAC973-1361-4C7B-B9CE-6A084DB70189}_v2_0",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\{1ABAC973-1361-4C7B-B9CE-6A084DB70189}_v2_0",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.373458700Z",
+    "object_type": "Mutant",
+    "name": "GameOverlayRender_PIDStream_mutex-IPCWrapper",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\GameOverlayRender_PIDStream_mutex-IPCWrapper",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.373776700Z",
+    "object_type": "Mutant",
+    "name": "SmartScreenRemoteDataedgeSettings1ba47828e0fa7c728a29ccc5f6844e7b",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\SmartScreenRemoteDataedgeSettings1ba47828e0fa7c728a29ccc5f6844e7b",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.374086900Z",
+    "object_type": "Mutant",
+    "name": "HKEY_LOCAL_MACHINE_SOFTWARE_Microsoft_Speech_Voices_Tokens_TTS_MS_EN-US_ZIRA_11.0_Mutex",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\HKEY_LOCAL_MACHINE_SOFTWARE_Microsoft_Speech_Voices_Tokens_TTS_MS_EN-US_ZIRA_11.0_Mutex",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.374390300Z",
+    "object_type": "Mutant",
+    "name": "App.67ef8a744d93978a_20952_Mutex",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\App.67ef8a744d93978a_20952_Mutex",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.374694700Z",
+    "object_type": "Mutant",
+    "name": "DDrawWindowListMutex",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\DDrawWindowListMutex",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.374994900Z",
+    "object_type": "Semaphore",
+    "name": "CDP_CALLBACK_8FFFEA05-B1B2-BE7E-0421-49F252847AAC",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\CDP_CALLBACK_8FFFEA05-B1B2-BE7E-0421-49F252847AAC",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.375289900Z",
+    "object_type": "Mutant",
+    "name": "SmartScreenLocalDatadownloadCachefe567b9e76f40f2da56959724d5dc4c3",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\SmartScreenLocalDatadownloadCachefe567b9e76f40f2da56959724d5dc4c3",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.375586900Z",
+    "object_type": "Mutant",
+    "name": "MSCTF.CtfServerMutexDefault5",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\MSCTF.CtfServerMutexDefault5",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.375885600Z",
+    "object_type": "Mutant",
+    "name": "mfx_d3d_mutex",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\mfx_d3d_mutex",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.376186300Z",
+    "object_type": "Mutant",
+    "name": "ZonesCacheCounterMutex",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\ZonesCacheCounterMutex",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.376478900Z",
+    "object_type": "Mutant",
+    "name": "Windows Terminal 9c8ddb2f2a8e8158",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\Windows Terminal 9c8ddb2f2a8e8158",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.376782900Z",
+    "object_type": "Semaphore",
+    "name": "CDP_CALLBACK_385924E7-4104-736B-45E4-5B44010A7346",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\CDP_CALLBACK_385924E7-4104-736B-45E4-5B44010A7346",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.377087100Z",
+    "object_type": "Semaphore",
+    "name": "InputApp_QS_00003b90",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\InputApp_QS_00003b90",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.377384900Z",
+    "object_type": "Mutant",
+    "name": "SteamXInput_mutex-IPCWrapper",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\SteamXInput_mutex-IPCWrapper",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.377679300Z",
+    "object_type": "Mutant",
+    "name": "eed3bd3a-a1ad-4e99-987b-d7cb3fcfa7f0 - S-1-5-21-1679194224-4070765323-3949800032-1001",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\eed3bd3a-a1ad-4e99-987b-d7cb3fcfa7f0 - S-1-5-21-1679194224-4070765323-3949800032-1001",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.377970200Z",
+    "object_type": "Mutant",
+    "name": "__DDrawExclMode__",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\__DDrawExclMode__",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.378259600Z",
+    "object_type": "Mutant",
+    "name": "{1BBC83F3-72CB-453B-AD96-E1028AFFB5E9}_v3_0_0",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\{1BBC83F3-72CB-453B-AD96-E1028AFFB5E9}_v3_0_0",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.378553200Z",
+    "object_type": "Mutant",
+    "name": "SmartScreenLocalDatauriCachefe567b9e76f40f2da56959724d5dc4c3",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\SmartScreenLocalDatauriCachefe567b9e76f40f2da56959724d5dc4c3",
+    "verdict": "Clean",
+    "matched_rule": null
+  },
+  {
+    "timestamp": "2026-01-10T22:52:10.378843500Z",
+    "object_type": "Mutant",
+    "name": "{2627E361-24E2-4F14-99ED-A20D0685D8DD}_v20_0",
+    "path": "\\Sessions\\5\\BaseNamedObjects\\{2627E361-24E2-4F14-99ED-A20D0685D8DD}_v20_0",
+    "verdict": "Clean",
+    "matched_rule": null
+  }
+]

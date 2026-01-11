@@ -1,0 +1,53 @@
+{
+  "description": "Allowlist template for MutexMap. Rename this file to 'allowlist.json' or use it with the -a flag.",
+  "exact_matches": [
+    "AccessibilitySoundAgentRunning",
+    "Global\\AccessBridge-32",
+    "Global\\AccessBridge-64",
+    "DefaultSpoolerMutex",
+    "ShimCacheMutex",
+    "DBWinMutex",
+    "ZonesCacheCounterMutex",
+    "ZonesLockedCacheCounterMutex",
+    "RasDialEventMutex",
+    "FontCachePort",
+    "Global\\I3EXEC",
+    "antigravity",
+    "EVERYTHING_MUTEX"
+  ],
+  "prefixes": [
+    "SM0:",
+    "Local\\SM0:",
+    "NvAppNvXDSync-",
+    "NvXDSync-",
+    "Log.NVIDIA",
+    "SteamChrome_",
+    "SteamController_",
+    "SteamWebHelper_",
+    "SteamXInput",
+    "PowerToys_",
+    "Citrix",
+    "TeamViewer",
+    "Global\\CLR_",
+    "Global\\Cor_",
+    "Local\\MSCTF.",
+    "Local\\WER",
+    "Microsoft.Windows.explorer",
+    "C::Users",
+    "ClickToRun",
+    "SmartScreen",
+    "CDP_CALLBACK",
+    "PSReadLine",
+    "Jellyfin",
+    "MidiMapper",
+    "Scsi"
+  ],
+  "suffixes": ["!dfMaintainer", "!Connected"],
+  "contains": [
+    "_Perf_Library_Lock_PID_",
+    "_WilStaging_",
+    "_WilError_",
+    "ESENT Performance",
+    "DDraw"
+  ]
+}
